@@ -1,0 +1,2 @@
+set(__QT_DEPLOY_TARGET_appTransitClient_FILE /media/soniya/Work/Project/personal project/TransitPulse/TransitClient/TransitClient/build/Desktop_Qt_6_11_0_Debug/appTransitClient)
+set(__QT_DEPLOY_TARGET_appTransitClient_TYPE EXECUTABLE)

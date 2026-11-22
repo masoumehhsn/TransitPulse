@@ -1,0 +1,14 @@
+-rootPath
+/media/soniya/Work/Project/personal project/TransitPulse/TransitClient/TransitClient
+-cmake-output
+-output-file
+/media/soniya/Work/Project/personal project/TransitPulse/TransitClient/TransitClient/build/Desktop_Qt_6_11_0_Debug/.qt/qml_imports/appTransitClient_conf.cmake
+-importPath
+/media/soniya/Work/Project/personal project/TransitPulse/TransitClient/TransitClient/build/Desktop_Qt_6_11_0_Debug
+-importPath
+/media/soniya/Work/Project/personal project/TransitPulse/TransitClient/TransitClient/build/Desktop_Qt_6_11_0_Debug/TransitClient
+-importPath
+/home/soniya/Qt/6.11.0/gcc_64/qml
+-qrcFiles
+/media/soniya/Work/Project/personal project/TransitPulse/TransitClient/TransitClient/build/Desktop_Qt_6_11_0_Debug/.qt/rcc/qmake_TransitClient.qrc
+/media/soniya/Work/Project/personal project/TransitPulse/TransitClient/TransitClient/build/Desktop_Qt_6_11_0_Debug/.qt/rcc/appTransitClient_raw_qml_0.qrc

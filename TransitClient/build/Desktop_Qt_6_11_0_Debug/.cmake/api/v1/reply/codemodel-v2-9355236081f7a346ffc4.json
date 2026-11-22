@@ -1,0 +1,223 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-17d3688a9111f38b4433.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "TransitClient",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-ec329eba989c7535be41.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-d513d36e3795fad45634.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-4c960661dd65da88d7f6.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-64724a7f0be12fe7d261.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-c60528c71b5ee94d41ec.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTransitClient::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTransitClient-Debug-06bc3fde14062f602a18.json",
+					"name" : "appTransitClient",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTransitClient_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTransitClient_autogen-Debug-9156df1d7fbd350d2d1a.json",
+					"name" : "appTransitClient_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTransitClient_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTransitClient_autogen_timestamp_deps-Debug-c8e0e4369b09202024c0.json",
+					"name" : "appTransitClient_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTransitClient_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTransitClient_copy_qml-Debug-1e38cdcb7fcb2c54936f.json",
+					"name" : "appTransitClient_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTransitClient_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTransitClient_copy_res-Debug-51ac4c0265214186387b.json",
+					"name" : "appTransitClient_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTransitClient_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTransitClient_qmlimportscan-Debug-1932c4e6d663908d1f3f.json",
+					"name" : "appTransitClient_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTransitClient_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTransitClient_qmllint-Debug-2a29b3e53d7d39821e49.json",
+					"name" : "appTransitClient_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTransitClient_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTransitClient_qmllint_json-Debug-c1d510593faeab554974.json",
+					"name" : "appTransitClient_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTransitClient_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTransitClient_qmllint_module-Debug-dce5543c0de1a38cde08.json",
+					"name" : "appTransitClient_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTransitClient_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTransitClient_qmltyperegistration-Debug-18f52cab92afc0112f0e.json",
+					"name" : "appTransitClient_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clean_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clean_qml_context_properties-Debug-edbd201e834ab1cf7c0c.json",
+					"name" : "clean_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dump_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dump_qml_context_properties-Debug-1d62d86ab9f8565529a6.json",
+					"name" : "dump_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Debug-9e840f4c62fc397d3e7e.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appTransitClient_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appTransitClient_aotstats_target-Debug-89b0236181c5bbb339b6.json",
+					"name" : "module_appTransitClient_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/media/soniya/Work/Project/personal project/TransitPulse/TransitClient/TransitClient/build/Desktop_Qt_6_11_0_Debug",
+		"source" : "/media/soniya/Work/Project/personal project/TransitPulse/TransitClient/TransitClient"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

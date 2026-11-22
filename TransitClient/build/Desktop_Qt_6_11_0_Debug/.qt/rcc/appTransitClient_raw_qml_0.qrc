@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/TransitClient/">
+    <file alias="Main.qml">/media/soniya/Work/Project/personal project/TransitPulse/TransitClient/TransitClient/Main.qml</file>
+  </qresource>
+</RCC>
+
